@@ -4,6 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Designing Intent for SMARTe – Prajyot Bhoir</title>
+<meta name="description" content="Who’s ready to buy right now? How weekly buying signals became something a rep can read at a glance.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prajyot Bhoir">
+<meta property="og:title" content="Designing Intent for SMARTe – Prajyot Bhoir">
+<meta property="og:description" content="Who’s ready to buy right now? How weekly buying signals became something a rep can read at a glance.">
+<meta property="og:url" content="https://prajyotbhoir.github.io/Portfolio/intent.html">
+<meta property="og:image" content="https://prajyotbhoir.github.io/Portfolio/og-intent.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Designing Intent for SMARTe – Prajyot Bhoir">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Designing Intent for SMARTe – Prajyot Bhoir">
+<meta name="twitter:description" content="Who’s ready to buy right now? How weekly buying signals became something a rep can read at a glance.">
+<meta name="twitter:image" content="https://prajyotbhoir.github.io/Portfolio/og-intent.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -503,7 +517,7 @@ strong,b,th{font-weight:600}
 .clk{width:15px;height:15px;flex:none;margin-left:-4px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .toc a .clk{margin-left:-4px}
 .sec h2 .clk{margin-left:0;width:.72em;height:.8em;margin-right:.35em;vertical-align:-.04em;stroke-width:1.6;color:var(--g500)}
-.p2box{display:flex;align-items:center;justify-content:flex-end;min-height:150px;padding:0 clamp(24px,4vw,44px);border-radius:24px;background:var(--g100);border:1px solid var(--g200)}
+.p2box{display:flex;align-items:center;justify-content:center;min-height:150px;padding:0 clamp(24px,4vw,44px);border-radius:24px;background:var(--g100);border:1px solid var(--g200)}
 .p2box span{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:99px;background:#fff;border:1px solid var(--g200);font-size:14px;color:var(--g500)}
 .p2box .clk{width:14px;height:14px;margin:0}
 
@@ -548,6 +562,60 @@ strong,b,th{font-weight:600}
 }
 @media (prefers-reduced-motion:reduce){.js .imp-c{opacity:1;transform:none;transition:none}}
 @media (prefers-reduced-motion:reduce){.progress i{transition:none}}
+
+/* site footer */
+.sfoot{position:relative;z-index:2;margin:72px clamp(10px,1.6vw,22px) clamp(10px,1.6vw,22px);padding:clamp(40px,6vw,80px) clamp(24px,5vw,72px) clamp(28px,3vw,40px);border-radius:28px;background:#111928;color:#fff;font-family:'SF Pro','SF Pro Text',-apple-system,BlinkMacSystemFont,'Inter',system-ui,sans-serif}
+.sfoot *{box-sizing:border-box}
+.sf-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:end}
+.sf-h{margin:0;font-family:'SF Pro Display',-apple-system,BlinkMacSystemFont,'Inter',system-ui,sans-serif;font-weight:600;font-size:clamp(34px,4.6vw,64px);line-height:1.1;letter-spacing:-.035em;color:#9CA3AF;text-wrap:balance}
+.sf-h b{font-weight:600;color:#fff}
+.sf-win{position:relative;display:inline-block;vertical-align:top;height:1.1em;line-height:1.1;overflow:hidden;white-space:nowrap;transition:width .6s cubic-bezier(.7,0,.2,1)}
+.sf-w{position:absolute;left:0;top:0;padding-right:.04em;font-style:normal;font-weight:600;color:#fff;transform:translateY(-105%);opacity:0;transition:transform .6s cubic-bezier(.7,0,.2,1),opacity .6s}
+.sf-w.cur{transform:none;opacity:1}.sf-w.out{transform:translateY(105%);opacity:0}
+.sf-c{display:flex;flex-direction:column;gap:clamp(22px,3vw,34px)}
+.sf-k{margin:0 0 10px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6B7280}
+.sf-copy{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14);cursor:pointer;font-size:clamp(17px,1.7vw,22px);line-height:1.3;color:#fff;transition:border-color .25s}
+.sf-copy:hover,.sf-copy:focus-visible{border-color:rgba(255,255,255,.5)}
+.sf-copy:focus-visible{outline:2px solid #7aa0ff;outline-offset:4px;border-radius:4px}
+.sf-copy span{user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+.sf-copy i{position:relative;flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.08);color:#D1D5DB;transition:background .25s,color .25s}
+.sf-copy:hover i{background:rgba(255,255,255,.16);color:#fff}
+.sf-copy i svg{grid-area:1/1;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:opacity .2s,transform .25s}
+.sf-copy i svg+svg{opacity:0;transform:scale(.6)}
+.sf-copy.done i{background:#D3EFE0;color:#1F6B45}
+.sf-copy.done i svg:first-child{opacity:0;transform:scale(.6)}
+.sf-copy.done i svg+svg{opacity:1;transform:none}
+.sf-l{display:flex;flex-wrap:wrap;gap:10px}
+.sf-l a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.18);color:#fff;font-size:15px;line-height:1;text-decoration:none;transition:background .25s,border-color .25s,transform .25s}
+.sf-l a svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.sf-l a:hover,.sf-l a:focus-visible{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45)}
+.sf-l a:hover svg,.sf-l a:focus-visible svg{transform:translate(2px,-2px)}
+.sf-l a:focus-visible{outline:2px solid #7aa0ff;outline-offset:3px}
+.sf-b{display:flex;justify-content:space-between;gap:12px;margin-top:clamp(40px,6vw,72px);padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#6B7280}
+.sf-dock{padding-bottom:116px}
+@media(max-width:860px){.sf-in{grid-template-columns:1fr;align-items:start}}
+@media(max-width:520px){.sf-b{flex-direction:column;gap:4px}}
+@media(prefers-reduced-motion:reduce){.sf-win,.sf-w{transition:none}}
+/* contact dropdown */
+.ct{position:relative}
+.ct-b{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 20px;border-radius:99px;background:#ECE7FB;color:#111928;font-family:var(--sans);font-size:15px;font-weight:500;cursor:pointer;transition:background .25s,transform .25s}
+.ct-b:hover{background:#E2DAF8}.ct-b:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.ct-cv{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.ct.open .ct-cv{transform:rotate(180deg)}
+.ct-m{position:absolute;right:0;top:calc(100% + 14px);width:min(340px,calc(100vw - 28px));padding:8px;border-radius:22px;background:#fff;border:1px solid #E5E7EB;box-shadow:0 30px 60px -24px rgba(17,25,40,.35);opacity:0;visibility:hidden;transform:translateY(-8px) scale(.98);transform-origin:top right;transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1),visibility 0s .3s}
+.ct.open .ct-m{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.ct-r{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:12px 12px 12px 14px;border-radius:14px;cursor:pointer;transition:background .2s}
+.ct-r+.ct-r{margin-top:2px}
+.ct-r:hover,.ct-r:focus-visible{background:#F3F4F6}.ct-r:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.ct-r span{display:flex;flex-direction:column;min-width:0}
+.ct-r small{font-size:11.5px;letter-spacing:.02em;color:#9CA3AF}
+.ct-r em{margin-top:2px;font-style:normal;font-size:16px;color:#111928;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.ct-r i{position:relative;flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#6B7280}
+.ct-r i svg{grid-area:1/1;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:opacity .2s,transform .25s}
+.ct-r i svg+svg{opacity:0;transform:scale(.6)}
+.ct-r.done i{background:#D3EFE0;color:#1F6B45}
+.ct-r.done i svg:first-child{opacity:0;transform:scale(.6)}.ct-r.done i svg+svg{opacity:1;transform:none}
+@media(max-width:760px){.nav.cap .nav-in{max-width:100%}}
 </style>
 </head>
 <body>
@@ -555,7 +623,13 @@ strong,b,th{font-weight:600}
 <div class="nav" id="nav">
   <div class="nav-in">
     <a class="logo" href="index.html" aria-label="Home">PB.</a>
-    <div class="tools"><a class="tool" style="--c:#FBEFB8" href="#" data-tip="Resume" aria-label="Resume"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M8 4h8.5L21 8.5V23a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 23V5.5A1.5 1.5 0 0 1 8 4z" fill="#fff"/><path d="M16.5 4v3a1.5 1.5 0 0 0 1.5 1.5h3z" fill="#EBC94F"/><rect x="9.5" y="12.5" width="9" height="1.8" rx=".9" fill="#EBC94F"/><rect x="9.5" y="16" width="9" height="1.8" rx=".9" fill="#F3DC8A"/><rect x="9.5" y="19.5" width="5.5" height="1.8" rx=".9" fill="#F3DC8A"/></svg></a><a class="tool" style="--c:#ECE7FB" href="mailto:hello@example.com" data-tip="Contact" aria-label="Contact"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="7" width="20" height="14.5" rx="3.2" fill="#fff"/><path d="m5.6 9.4 8.4 6.1 8.4-6.1" fill="none" stroke="#A99BE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <div class="ct" id="ct"><button type="button" class="ct-b" id="ctb" aria-expanded="false" aria-controls="ctm" aria-haspopup="true">Contact<svg class="ct-cv" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6.5 4 4 4-4"/></svg></button>
+<div class="ct-m" id="ctm" role="group" aria-label="Contact details">
+<button type="button" class="ct-r" data-copy="+91 76669 06668" aria-label="Copy phone number"><span><small>Phone</small><em>+91 76669 06668</em></span><i><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="2"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></i></button>
+<button type="button" class="ct-r" data-copy="prajyotbhoir999@gmail.com" aria-label="Copy email address"><span><small>Email</small><em>prajyotbhoir999@gmail.com</em></span><i><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="2"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></i></button>
+<a class="ct-r" href="https://www.linkedin.com/in/prajyot-bhoir/" target="_blank" rel="noopener"><span><small>LinkedIn</small><em>@prajyot-bhoir</em></span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></i></a>
+<a class="ct-r" href="https://drive.google.com/file/d/1yMUSA4EBHVwo7Fg48AWVipHEmG2m_jVy/view?usp=sharing" target="_blank" rel="noopener"><span><small>Resume &middot; Google Drive</small><em>Prajyot-Bhoir-Resume</em></span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></i></a>
+</div></div>
   </div>
 </div>
 <header class="banner">
@@ -872,6 +946,28 @@ strong,b,th{font-weight:600}
   </main>
 </div>
 
+<footer class="sfoot" id="sitefoot" aria-label="Contact">
+  <div class="sf-in">
+    <h2 class="sf-h"><b>Let&rsquo;s <span class="sf-win" id="sfwin" aria-live="off">&#8203;<em class="sf-w cur">make</em><em class="sf-w">create</em><em class="sf-w">build</em><em class="sf-w">craft</em></span></b> something great together.</h2>
+    <div class="sf-c">
+      <div>
+        <p class="sf-k">Say hello</p>
+        <button type="button" class="sf-copy" data-copy="prajyotbhoir999@gmail.com" aria-label="Copy email address"><span>prajyotbhoir999@gmail.com</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="2"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></i></button>
+        <button type="button" class="sf-copy" data-copy="+91 76669 06668" aria-label="Copy phone number"><span>+91 76669 06668</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="2"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></i></button>
+      </div>
+      <div>
+        <p class="sf-k">Elsewhere</p>
+        <div class="sf-l">
+          <a href="https://www.linkedin.com/in/prajyot-bhoir/" target="_blank" rel="noopener">LinkedIn<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          <a href="https://www.behance.net/gallery/231535995/Fold-Money-App-Redesign" target="_blank" rel="noopener">Behance<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          <a href="https://medium.com/@prajyotbhoir999" target="_blank" rel="noopener">Medium<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sf-b"><span>&copy; 2026 Prajyot Bhoir</span><span>Designed by iterating with Claude. Always designing, never designed.</span></div>
+</footer>
+
 <script>
 (function(){
   var bar=document.getElementById('bar'),nav=document.getElementById('nav'),
@@ -991,6 +1087,38 @@ strong,b,th{font-weight:600}
       if(k<1)requestAnimationFrame(step)})(t0);
   },{threshold:.35});
   io.observe(el);
+})();
+</script>
+<script>
+(function(){
+  var win=document.getElementById('sfwin');if(!win)return;
+  var ws=[].slice.call(win.querySelectorAll('.sf-w')),i=0;
+  function fit(){win.style.width=ws[i].offsetWidth+'px'}
+  fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('resize',fit);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){
+    var cur=ws[i];i=(i+1)%ws.length;var nxt=ws[i];
+    cur.classList.remove('cur');cur.classList.add('out');nxt.classList.add('cur');win.style.width=nxt.offsetWidth+'px';
+    setTimeout(function(){cur.style.transition='none';cur.classList.remove('out');cur.offsetWidth;cur.style.transition=''},700)},2400);
+  [].forEach.call(document.querySelectorAll('.sf-copy'),function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-copy');
+      function ok(){b.classList.add('done');setTimeout(function(){b.classList.remove('done')},1600)}
+      function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);ok()}
+      if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);else fb();
+    });
+  });
+})();
+</script>
+<script>(function(){var c=document.getElementById('ct');if(!c)return;var b=document.getElementById('ctb');
+function set(o){c.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!c.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!c.contains(e.target))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&c.classList.contains('open')){set(false);b.focus()}});
+addEventListener('scroll',function(){if(c.classList.contains('open'))set(false)},{passive:true});
+[].forEach.call(c.querySelectorAll('[data-copy]'),function(r){r.addEventListener('click',function(){
+  var t=r.getAttribute('data-copy');function ok(){r.classList.add('done');setTimeout(function(){r.classList.remove('done')},1600)}
+  function fb(){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);ok()}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);else fb()})});
 })();
 </script>
 </body>
